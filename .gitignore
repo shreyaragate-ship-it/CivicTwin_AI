@@ -1,0 +1,32 @@
+
+# Python virtual environments
+.venv/
+venv/
+backend/.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+data/*.db
+
+# VS Code settings
+.vscode/
+
+# Uploaded files
+uploads/
+
+# Logs
+*.log
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+build/
+*.db
