@@ -19,7 +19,6 @@ app = Flask(
 
 # Allow field inspection uploads up to 25 MB
 app.config["MAX_CONTENT_LENGTH"] = 25 * 1024 * 1024
-
 # Register Field Inspection API
 app.register_blueprint(field_reports_bp)
 
